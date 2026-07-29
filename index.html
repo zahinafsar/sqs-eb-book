@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Event-Driven EasyWS: SQS &amp; EventBridge Deep Dive</title>
+<link rel="stylesheet" href="css/book.css" />
+</head>
+<body>
+
+<div id="progress-bar"><span id="progress-fill"></span></div>
+
+<button id="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+
+<aside id="sidebar">
+  <div class="brand">
+    <div class="brand-mark">
+      <svg viewBox="0 0 40 40" width="34" height="34">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="var(--accent)"/>
+            <stop offset="100%" stop-color="var(--accent-2)"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#bg1)" opacity="0.18"/>
+        <rect x="2.5" y="2.5" width="35" height="35" rx="9.5" fill="none" stroke="url(#bg1)"/>
+        <circle cx="12" cy="20" r="3.2" fill="var(--accent)"/>
+        <circle cx="28" cy="12" r="3.2" fill="var(--accent-2)"/>
+        <circle cx="28" cy="28" r="3.2" fill="var(--accent-2)"/>
+        <path d="M15 19 L25 13 M15 21 L25 27" stroke="var(--fg-dim)" stroke-width="1.4" fill="none"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <strong>Event-Driven EasyWS</strong>
+      <span>SQS &amp; EventBridge, deep</span>
+    </div>
+  </div>
+
+  <div class="sidebar-tools">
+    <input id="search" type="search" placeholder="Search the book…" autocomplete="off" spellcheck="false" />
+    <button id="theme-toggle" title="Toggle theme">
+      <svg class="ico-moon" viewBox="0 0 24 24" width="16" height="16"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" fill="currentColor"/></svg>
+      <svg class="ico-sun" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <nav id="toc"></nav>
+
+  <div class="sidebar-foot">
+    <div class="read-state"><span id="read-count">0</span> / <span id="read-total">0</span> chapters read</div>
+    <button id="reset-progress" class="linky">reset progress</button>
+  </div>
+</aside>
+
+<main id="main">
+  <article id="content"></article>
+
+  <nav id="pager">
+    <button id="prev-btn" class="pager-btn"><span class="pager-dir">Previous</span><span class="pager-title"></span></button>
+    <button id="next-btn" class="pager-btn next"><span class="pager-dir">Next</span><span class="pager-title"></span></button>
+  </nav>
+
+  <footer id="footer">
+    <p>Written against the EasyWS codebase: Hono + AWS SDK v3 server, React client, AWS CDK (TypeScript) infrastructure.</p>
+  </footer>
+</main>
+
+<div id="mini-toc"></div>
+
+<script src="js/lib/highlight.js"></script>
+<script src="js/lib/diagrams.js"></script>
+<script src="js/lib/widgets.js"></script>
+<script src="js/chapters/00-intro.js"></script>
+<script src="js/chapters/01-why-async.js"></script>
+<script src="js/chapters/02-sqs-anatomy.js"></script>
+<script src="js/chapters/03-visibility.js"></script>
+<script src="js/chapters/04-delivery-semantics.js"></script>
+<script src="js/chapters/05-dlq-retries.js"></script>
+<script src="js/chapters/06-lambda-esm.js"></script>
+<script src="js/chapters/07-eventbridge-core.js"></script>
+<script src="js/chapters/08-patterns-matching.js"></script>
+<script src="js/chapters/09-targets-pipes-scheduler.js"></script>
+<script src="js/chapters/10-architecture-patterns.js"></script>
+<script src="js/chapters/11-easyws-build.js"></script>
+<script src="js/chapters/12-testing-local.js"></script>
+<script src="js/chapters/13-observability-cost.js"></script>
+<script src="js/chapters/14-cheatsheet.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
